@@ -1,0 +1,45 @@
+# Node / Frontend Dependencies & Builds
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+*.sqlite3-journal
+venv/
+.venv/
+env/
+*.env
+
+# Desktop / Tauri / Electron Artifacts
+client/desktop/dist/
+client/desktop/out/
+src-tauri/target/
+
+# Mobile / Android Artifacts
+client/android/.gradle/
+client/android/build/
+client/android/app/build/
+client/android/.idea/
+client/android/local.properties
+
+# Logs & Debugging
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Configs (Except shared settings)
+.idea/
+*.sublime-project
+*.sublime-workspace
