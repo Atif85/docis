@@ -1,6 +1,6 @@
 /** Base vault node extended by VaultFile and VaultFolder */
 interface VaultBaseNode {
-  path: string;
+  readonly path: string;
   name: string;
   parentPath: string | null;
 }
